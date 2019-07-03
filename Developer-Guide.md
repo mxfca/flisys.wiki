@@ -39,7 +39,7 @@ FliSys project uses two main branchs that does not accept directly push into it:
 * Master
 * Development
 
-This branch is the stable version of FliSys and is updated after development branch has been extensively tested.
+The **master** branch is the stable version of FliSys and is updated after **development** branch has been extensively tested.
 
 The **development** branch is the place where new approved and tested codes lives.
 
