@@ -1,6 +1,24 @@
 # FliSys Developer Guide
 
-This document is still a little guide of how you can contribuite to the project through development codes.
+This document is still a little guide of how you can contribute to the project through your development skill.
+
+## Knowledge Skill
+
+This is just a guide to help you identify yourself as able to contribute as developer in the project. Of course, you does not need to meet all of them, but you need to know at least one of these:
+
+* Git
+* Travis CI
+* PHP language
+* JavaScript language
+* Docker
+* Shell Bash Script
+* Security
+
+Example Scenarios:
+
+1. if you just know Git, you can contribute doing approved branch merges.
+2. if you just know Bash, you can contribute doing containers automations and review pull requests related to bash.
+3. if you just know Travis CI, you can contribute creating new validations.
 
 ## FliSys Branchs
 
