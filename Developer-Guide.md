@@ -59,3 +59,34 @@ or
 $db_response = null;  # will hold database response data after searching for lectures
 ```
 
+## Variable Declaration
+
+PHP and Javascript allow use of variables without previous declaration, but as best practice to a better coding it is required to declare all variables with its default values that will be used in any scope and/or class.
+
+_Global Scope_
+```
+# Global Variables at the begining of the PHP page
+$user = "default value";  # will hold username
+$permission = []; # an array that will hold user's permissions
+```
+
+_Class - Global Scope_
+```
+class foo {
+  protected $user = "";  # will hold username
+  protected $permission = [];  # an array that will hold user's permissions
+}
+```
+
+_Class Method - Local Scope_
+```
+class foo {
+  protected function get_user($username = null) {
+    $sql_user = ""; # hold SQL string to query database
+
+    .. code goes here ...
+  }
+}
+```
+
+**IMPORTANT:** any variable not previous declared will result in an automatic deny of the pull request.
