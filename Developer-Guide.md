@@ -2,6 +2,21 @@
 
 This document is still a little guide of how you can contribuite to the project through development codes.
 
+## FliSys Branchs
+
+FliSys project uses two main branchs that does not accept directly push into it:
+
+* Master
+* Development
+
+This branch is the stable version of FliSys and is updated after development branch has been extensively tested.
+
+The **development** branch is the place where new approved and tested codes lives.
+
+You should create your own branch derived from development branch. Each derived branch MUST have only one focus, instead to hold the world in it, for example: if you are creating a new feature, create a branch named the feature and works only on it (_does not works on bugfixes in other codes_), but if you want to do a bugfix, create a branch that name this bugfix and works only on it (_does not create features_).
+
+When your code is ready, push to your own branch and create a pull request to development branch. Does not forget to add the user "mxfca" as your reviewer.
+
 ## Code Editor Software
 
 There is not a default code editor software. You can use your favorite software to develop code to FliSys, in case you does not have one, you can search on the web and below you can take a look in some suggestions:
