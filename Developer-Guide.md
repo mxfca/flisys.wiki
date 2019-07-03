@@ -41,8 +41,9 @@ Comments in the code is the best practice to yourself and others collaborator to
 ```
 # @brief Describe the purpose of this function
 # @param limit Integer. A number to limit database search. Default is 0 for no limit.
+# @param word_search String. A string to be used in the search that contains its value. Default is blank.
 # @return JSON
-function db_search($limit = 0) {
+function db_search($limit = 0, $word_search = "") {
 ... code goes here ...
 }
 ```
