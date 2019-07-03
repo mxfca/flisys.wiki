@@ -67,7 +67,7 @@ if ( option_01 == "some_value"
 
 ## Code Comments
 
-Comments in the code is the best practice to yourself and others collaborator to maintain FliSys development, also it helps a lot during code reading during approval process. Some parts of code require comments, but you are free to add more others in the code.
+Comments in the code is the best practice to yourself and others collaborator to maintain FliSys development, also it helps a lot during code reading for approval process or learning. Some parts of the code requires comments, but you are free to add more others in the code. Below you can check the required comments that your code must have.
 
 To learn more about code comments and documentation, please check at [phpDocumentator](https://phpdoc.org/).
 
