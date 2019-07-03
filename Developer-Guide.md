@@ -69,27 +69,40 @@ if ( option_01 == "some_value"
 
 Comments in the code is the best practice to yourself and others collaborator to maintain FliSys development, also it helps a lot during code reading during approval process. Some parts of code require comments, but you are free to add more others in the code.
 
-1. **Before a function declaration**. This comments should describe what is the purpose of the function, which are its arguments and the expected return in case of success or failure, such as:
+To learn more about code comments and documentation, please check at [phpDocumentator](https://phpdoc.org/).
+
+1. **Before Class declaration**. This comments should describe the purpose of the class.
 
 ```
-# @brief Describe the purpose of this function
-# @param limit Integer. A number to limit database search. Default is 0 for no limit.
-# @param word_search String. A string to be used in the search that contains its value. Default is blank.
-# @return JSON
+/**
+ * A short description of the purpose of this class in one line only (must finish using period).
+ * A long description using multiline
+ */
+class foo {
+  ...methods goes here...
+}
+```
+
+2. **Before a function declaration**. This comments should describe what is the purpose of the function, which are its arguments and the expected return in case of success or failure, such as:
+
+```
+/**
+ * A short description of the purpose of this function in one line only (must finish using period).
+ * A long description of this function, can be multiline
+ * @param integer $limit A number to limit database search. Default is 0 for no limit.
+ * @param string $word_search A string to be used in the search that contains its value. Default is blank.
+ * @return array|null
+ */
 function db_search($limit = 0, $word_search = "") {
 ... code goes here ...
 }
 ```
 
-2. **Variable declaration in any scope (global, local, etc)**. This comment is required to a reader rapidly identify what is the purpose of that variable.
+3. **Variable declaration in any scope (global, local, etc)**. This comment is required to a reader rapidly identify what is the purpose of that variable.
 
 ```
-# will hold database response data after searching for lectures
+/** @var string Holds database response data after searching for lectures */
 $db_response = null;
-```
-or
-```
-$db_response = null;  # will hold database response data after searching for lectures
 ```
 
 ## Variable Declaration
@@ -99,15 +112,19 @@ PHP and Javascript allow use of variables without previous declaration, but as b
 _Global Scope_
 ```
 # Global Variables at the begining of the PHP page
-$user = "default value";  # will hold username
-$permission = []; # an array that will hold user's permissions
+/** @var string will hold username */
+$user = "default value";
+/** @var string[] An array of strings that will hold user's permissions */
+$permission = [];
 ```
 
 _Class - Global Scope_
 ```
 class foo {
-  protected $user = "";  # will hold username
-  protected $permission = [];  # an array that will hold user's permissions
+  /** @var string will hold username */
+  protected $user = "";
+  /** @var string[] An array of strings that will hold user's permissions */
+  protected $permission = [];
 }
 ```
 
@@ -115,7 +132,8 @@ _Class Method - Local Scope_
 ```
 class foo {
   protected function get_user($username = null) {
-    $sql_user = ""; # hold SQL string to query database
+    /** @var string SQL string to query database */
+    $sql_user = "";
 
     .. code goes here ...
   }
